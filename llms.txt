@@ -1,0 +1,14 @@
+# font-shape
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [font-shape](https://docs.rs/font-shape): v?, 
+
+## Docs
+
+- [font-shape site](https://font-shape.wyattau.com/)
+- [Source](https://github.com/WyattAu/font-shape)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
