@@ -12,3 +12,11 @@
 - [Source](https://github.com/WyattAu/font-shape)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [fresco](https://fresco.wyattau.com/): same estate area, SESSION INDEX (2026-11-14 -> 2026-12-01, chronological - the block below is text
+- [font-model](https://font-model.wyattau.com/): same estate area, Typed owned editable font model: glyph outlines, cmap formats 4 and 12, metrics.
+- [color-kit](https://color-kit.wyattau.com/): same estate area, Colour science leaf (L0): linear sRGB core, Oklab/OkLCH gamut mapping, WCAG 2.1 
+- [theme-kit](https://theme-kit.wyattau.com/): same estate area, Typed design-token contract (L1): DTCG 2025.10 round-trip, closed role vocabular
+- [theme-egui](https://theme-egui.wyattau.com/): same estate area, egui/epaint lowering for theme-kit (L2): places approved roles into Visuals with
