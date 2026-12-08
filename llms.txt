@@ -1,10 +1,10 @@
 # font-shape
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Glyph rasterization and text measurement: scanline fill, stroke expansion,. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [font-shape](https://docs.rs/font-shape): v?, 
+- [font-shape](https://docs.rs/font-shape): v0.1.1, Glyph rasterization and text measurement: scanline fill, stroke expansion,
 
 ## Docs
 
